@@ -46,13 +46,13 @@ If you prefer not to download the model files and do not have Python and pip ins
 Pull the Docker image:
 
 ```
-docker pull neaz/classifier_api
+docker pull aayushman/classifier_api
 ```
 
 Then run the image using:
 
 ```
-docker run -p 5000:5000 neaz/classifier_api
+docker run -p 5000:5000 aayushman/classifier_api
 ```
 
 This will start the app in a Docker container, and you can access it on `http://localhost:5000`.
